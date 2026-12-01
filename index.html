@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il tuo calendario dell’avvento</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=Nunito:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="dc" aria-hidden="true"></div>
+
+<section id="in">
+<div class="eb">Dicembre è arrivato</div>
+<h1>Il tuo calendario<br>dell’avvento</h1>
+<div id="door" role="button" tabindex="0" aria-label="Bussa alla porta per entrare"><div class="gl"></div><div class="dl"></div><div class="dr"></div><div class="wr"></div><input id="nm" maxlength="14" placeholder="Il tuo nome" aria-label="Il tuo nome" autocomplete="given-name"></div>
+<p class="hint">Scrivi il tuo nome e bussa per entrare</p>
+</section>
+
+<div id="app" hidden><div class="wrap">
+<div class="side"><h1 id="hi"></h1><div class="pill" id="cd"></div><div><button class="btn ghost" id="op">Personalizza</button></div><div class="test" id="tb" hidden>Modalità prova: tutte le caselle sono aperte</div></div>
+<div class="cal">
+<label id="zone" for="f"><b>Lancia qui la tua foto</b><span>Tocca per scegliere una foto: finirà nel canestro e comparirà sul calendario.</span>
+<svg id="hoop" viewBox="0 0 120 110" width="120" aria-hidden="true"><rect x="25" y="2" width="70" height="45" rx="3" fill="none" stroke="#e8743b" stroke-width="3"/><g id="net" stroke="#999" stroke-width="1.5" fill="none"><path d="M28 64L45 106M44 68L52 108M60 70V109M76 68L68 108M92 64L75 106M32 80H88M38 94H82"/></g><ellipse cx="60" cy="62" rx="34" ry="7" fill="none" stroke="#e8743b" stroke-width="5"/></svg>
+<input type="file" id="f" accept="image/*"></label>
+<div id="g"></div></div>
+<div class="how"><h2>Come funziona</h2><ol>
+<li>Ogni giorno, dall’1 al 25 dicembre, si apre la casella con quel numero: quella di oggi è la più luminosa.</li>
+<li>Se salti un giorno non succede niente: le caselle già passate restano aperte, apri quando vuoi.</li>
+<li>Con “Personalizza” scegli colori, decorazioni e foto. Premi “Salva” e resta tutto com’è.</li></ol>
+<small>Nome, foto e stile restano solo su questo dispositivo.</small></div>
+</div></div>
+
+<div class="ov" id="m" hidden><div class="card" role="dialog" aria-modal="true"><div id="mb"></div><button class="btn" id="mc">Chiudi</button></div></div>
+<div class="ov" id="p" hidden><div class="card" role="dialog" aria-modal="true" aria-label="Personalizza">
+<h2>Personalizza</h2><h3>Colori</h3><div class="row" id="th"></div><h3>Decorazioni</h3><div class="row" id="dk"></div><h3>Foto</h3><button class="btn" id="cf">Cambia foto</button>
+<div><button class="btn" id="sv">Salva</button><button class="btn ghost" id="an" style="color:var(--ink)">Annulla</button></div></div></div>
+<div id="ts" hidden></div>
+
+<button id="tb2" hidden>🛠 Test</button>
+<div class="ov" id="tp" hidden><div class="card" role="dialog" aria-modal="true"><h2>Strumenti di test</h2><p>Solo per la beta.</p>
+<label>Giorno simulato<select id="sd"><option value="0">Oggi (vero)</option></select></label>
+<label><input type="checkbox" id="al"> Apri tutte le caselle</label>
+<div><button class="btn" id="rs">Azzera caselle aperte</button><button class="btn" id="rt">Azzera tutto (nome, foto, stile)</button><button class="btn ghost" id="tc" style="color:var(--ink)">Chiudi</button></div></div></div>
+<script src="app.js"></script>
+</body>
+</html>
