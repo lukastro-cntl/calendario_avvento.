@@ -35,7 +35,7 @@ function burst(em){if(calm||!em.length)return;for(let i=0;i<24;i++){const s=docu
  s.animate([{transform:'translateY(0)',opacity:1},{transform:'translateY(-'+(60+Math.random()*30)+'vh) rotate('+Math.random()*360+'deg)',opacity:0}],{duration:1800+Math.random()*1200,delay:Math.random()*400,easing:'ease-out'}).onfinish=()=>s.remove()}}
 
 /* contenuti delle 25 caselle */
-const IMG={noi:'immagini/noibat.png',sd:'immagini/snorlax-dorme.png',ss:'immagini/snorlax-sveglio.jpg',regalo:'immagini/regalo.jpg'};
+const IMG={noi:'noibat.png',sd:'snorlax-dorme.png',ss:'snorlax-sveglio.jpg',regalo:'regalo.jpg'};
 const YT={3:'',14:''}; /* qui l'ID del video YouTube (la parte dopo v=) per farlo partire dal sito */
 const yt=(n,q)=>YT[n]?'<iframe class="yt" src="https://www.youtube-nocookie.com/embed/'+YT[n]+'" allow="autoplay;encrypted-media" allowfullscreen></iframe>':'<a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(q)+'">Ascolta su YouTube</a>';
 const Q1=[['Qual è il mio cibo preferito?','Polpette della nonna','Lasagne','Pizza margherita','Hamburger'],['Qual è il mio colore preferito?','Giallo e blu','Rosso e nero','Verde e viola','Rosa e bianco'],['Quale animale adotterei per primo?','Un pastore tedesco','Un gatto','Un coniglio','Un ragno'],['Qual è il mio Pokémon preferito?','Snorlax','Pikachu','Charizard','Eevee'],['Dove vorrei andare in vacanza con te?','Giappone','Islanda','New York','Maldive']];
